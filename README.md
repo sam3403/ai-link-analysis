@@ -10,6 +10,16 @@ A FastAPI service that accepts a public website URL, extracts readable page cont
 
 The API is deployed on Render and can be tested directly through the interactive Swagger documentation. The free instance may spin down after inactivity, so the first request can take longer to respond.
 
+## 📸 Screenshots
+
+### Successful API Analysis
+
+![Successful API response](screenshots/api-success.png)
+
+### Automated URL Validation Tests
+
+![Five URL validation tests passed](screenshots/tests-passed.png)
+
 ## Features
 - `POST /link-analysis` accepts a website URL.
 - Extracts title, meta description, and readable text with BeautifulSoup.
