@@ -70,7 +70,7 @@ Open http://localhost:4000/docs
 - Competitor suggestions are AI-generated and should be verified independently.
 - Search-volume/ranking metrics are not included because no keyword-data API is connected.
 - This version analyzes one accessible page, not a full website crawl.
-- Redirects are rejected for safety; paste the final URL instead.
+- The API follows a limited number of redirects while validating destination URLs to reduce SSRF risks.
 - URL checks are a basic SSRF defense. Production deployments should add network-level egress controls, DNS-rebinding defenses, content-size limits, rate limiting, and stronger redirect validation.
 - Model prices and response time depend on current provider pricing, request size, and service load; verify current prices before publishing any cost comparison. This repo does not claim benchmarked latency.
 
